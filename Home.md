@@ -29,6 +29,12 @@ Welcome to the balancer wiki!
 ## Universal Balancers
 [[Universal balancers]]
 
+## Lane balancers
+[[Lane balancers]]
+* not that different from belt balancers
+* output lane balancer
+* input lane balancer
+
 ## Advanced optimization techniques
 [[Advanced optimization techniques]]
 
