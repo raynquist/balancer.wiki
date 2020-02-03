@@ -4,3 +4,7 @@
 ## Pigeonhole
 
 # Layout optimization
+* avoiding splitter connection
+    * more splitter
+    * splitter filter
+    * underground
