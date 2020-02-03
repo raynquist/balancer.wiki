@@ -4,15 +4,22 @@ Welcome to the balancer wiki!
 
 ## 2^n balancers
 [[2^n balancers]]
+* just multiply by 2
 
 ## n-n balancers
 [[n-n balancers]]
+* divide by 2
+* loopback
+    * multiple loopbacks
 
 ## n-m balancers
 [[n-m balancers]]
+* n-n + m-m
 
 ## Throughput-unlimited balancers
 [[Throughput-unlimited balancers]]
+* 2x n-n in series
+* n-m and m-m in series
 
 ## Universal Balancers
 [[Universal balancers]]
@@ -22,6 +29,17 @@ Welcome to the balancer wiki!
 
 ## Actual math?
 [[Graph Theory]]
+* benes
+* butterfly
 
 ## Throughput-unlimiters
 [[Throughput-unlimiters]]
+* sorting network
+    * odd-even
+    * other
+* benes
+
+## Uncategorized
+* balancers are reversible
+* must use all input or all output
+* sushi
