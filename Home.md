@@ -15,6 +15,7 @@ Welcome to the balancer wiki!
 ## n-m balancers
 [[n-m balancers]]
 * n-n + m-m
+    * remove redundant balancing
 * incorrect construction methods
     * loopback n-m
     * omit input/output
