@@ -23,8 +23,15 @@ Welcome to the balancer wiki!
 ## Throughput-unlimited balancers
 [[Throughput-unlimited balancers]]
 * 2x n-n in series
-* n-m and m-m in series
+    * 4-4
+    * proof
+* n-m
+    * n-m and m-m in series
+    * upsize then balance
 * throughput of regular balancers
+    * actual calculation of min throughput of 2^n balancers?
+* does not maintain balance
+* item timing
 
 ## Universal Balancers
 [[Universal balancers]]
@@ -32,8 +39,11 @@ Welcome to the balancer wiki!
 ## Lane balancers
 [[Lane balancers]]
 * not that different from belt balancers
-* output lane balancer
-* input lane balancer
+* sideload onto underground
+* sideload onto belt
+    * is in fact throughput unlimited
+    * output lane balancer
+    * input lane balancer
 
 ## Advanced optimization techniques
 [[Advanced optimization techniques]]
@@ -50,7 +60,15 @@ Welcome to the balancer wiki!
     * other
 * benes
 
+## Ratio splitter
+* belt speed limiter
+    * using lower tier belts
+
 ## Uncategorized
 * balancers are reversible
 * must use all input or all output
 * sushi
+* command-line analyzer
+    * does not support lane or priority
+    * false positives
+* balancer generator?
