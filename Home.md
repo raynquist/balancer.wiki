@@ -15,11 +15,15 @@ Welcome to the balancer wiki!
 ## n-m balancers
 [[n-m balancers]]
 * n-n + m-m
+* incorrect construction methods
+    * loopback n-m
+    * omit input/output
 
 ## Throughput-unlimited balancers
 [[Throughput-unlimited balancers]]
 * 2x n-n in series
 * n-m and m-m in series
+* throughput of regular balancers
 
 ## Universal Balancers
 [[Universal balancers]]
