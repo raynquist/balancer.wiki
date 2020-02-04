@@ -2,6 +2,8 @@ Welcome to the balancer wiki!
 
 ## Just give me the blueprints
 
+## What is a balancer
+
 ## 2^n balancers
 [[2^n balancers]]
 * just multiply by 2
