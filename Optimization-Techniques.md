@@ -1,13 +1,13 @@
-# Graph optimization
-## Emergent sub-balancer
+# Alternative graphs
+## Emergent sub-balancer substitution
 ## Loopback substitution
 ## Pigeonhole
-## Using lower tier belts
+## Mixing belt tiers
 * yellow loop
 * incorrect usage
 ## Throughtput-unlimited using priority
 
-# Layout optimization
+# Layout tricks
 * avoiding splitter connection
     * more splitter
     * splitter filter
