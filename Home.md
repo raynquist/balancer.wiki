@@ -47,8 +47,8 @@ Welcome to the balancer wiki!
     * output lane balancer
     * input lane balancer
 
-## Advanced optimization techniques
-[[Advanced optimization techniques]]
+## Optimization techniques
+[[Optimization techniques]]
 
 ## Actual math?
 [[Graph Theory]]
