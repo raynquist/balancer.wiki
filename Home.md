@@ -11,6 +11,7 @@ Welcome to the balancer wiki!
 ## n-n balancers
 [[n-n balancers]]
 * divide by 2
+    * or other numbers
 * loopback
     * multiple loopbacks
 
