@@ -56,6 +56,8 @@ Welcome to the balancer wiki!
 * benes
 * butterfly
 
+[[Geometric Sum]]
+
 ## Throughput-unlimiters
 [[Throughput-unlimiters]]
 * sorting network
