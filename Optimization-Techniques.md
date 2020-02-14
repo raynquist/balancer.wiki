@@ -1,6 +1,7 @@
 # Alternative graphs
 ## Emergent sub-balancer substitution
 ## Loopback substitution
+* over-balance
 ## Pigeonhole
 ## Mixing belt tiers
 * yellow loop
