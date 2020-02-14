@@ -4,27 +4,23 @@ Welcome to the balancer wiki!
 
 ## What is a balancer
 
-## 2^n balancers
-[[2^n balancers]]
-* just multiply by 2
-
-## n-n balancers
-[[n-n balancers]]
+## n-n balancer
+[[n-n balancer]]
 * divide by 2
     * or other numbers
 * loopback
     * multiple loopbacks
 
-## n-m balancers
-[[n-m balancers]]
+## n-m balancer
+[[n-m balancer]]
 * n-n + m-m
     * remove redundant balancing
 * incorrect construction methods
     * loopback n-m
     * omit input/output
 
-## Throughput-unlimited balancers
-[[Throughput-unlimited balancers]]
+## Throughput-unlimited balancer
+[[Throughput-unlimited balancer]]
 * 2x n-n in series
     * 4-4
     * proof
@@ -36,11 +32,11 @@ Welcome to the balancer wiki!
 * does not maintain balance
 * item timing
 
-## Universal Balancers
-[[Universal balancers]]
+## Universal Balancer
+[[Universal balancer]]
 
-## Lane balancers
-[[Lane balancers]]
+## Lane balancer
+[[Lane balancer]]
 * not that different from belt balancers
 * sideload onto underground
 * sideload onto belt
