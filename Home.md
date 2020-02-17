@@ -11,6 +11,8 @@ Welcome to the balancer wiki!
 * loopback
     * multiple loopbacks
 
+![n-n balancer](https://github.com/raynquist/balancer/blob/master/images/n-n%20balancer.png)
+
 ## n-m balancer
 [[n-m balancer]]
 * n-n + m-m
