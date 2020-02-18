@@ -26,6 +26,7 @@ Welcome to the balancer wiki!
 * 2x n-n in series
     * 4-4
     * proof
+    * loopback choice
 * n-m
     * n-m and m-m in series
     * upsize then balance
