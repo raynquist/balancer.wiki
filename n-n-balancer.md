@@ -1,4 +1,4 @@
-The simplest way to construct an n-n balancer is to use these 3 construction methods recursively:
+The simplest and most common way to construct an n-n balancer is to use these 3 construction methods recursively:
 
 1. 2-2 balancer is a splitter.
 2. if n is even, create two n/2 balancers, then balance each output from one balancer with one of the outputs from the other balancer.
