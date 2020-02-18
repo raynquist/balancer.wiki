@@ -10,13 +10,11 @@ The simplest and most common way to construct an n-n balancer is to use these 3 
 ![n-n balancer](https://github.com/raynquist/balancer/blob/master/images/n-n%20balancer.png)
 
 ## n-m balancer
-[[n-m balancer]]
-* n-n + m-m
-    * remove unused sections
-    * remove redundant balancing
-* incorrect construction methods
-    * loopback n-m
-    * omit input/output
+(Main page: [[n-m balancer]])
+
+To construct an n-m balancer, connect an n-n balancer to an m-m balancer.  Optionally remove any unused parts and any redundant balancing in the larger balancer.
+
+![n-m balancer](https://github.com/raynquist/balancer/blob/master/images/n-m%20balancer.png)
 
 ## Throughput-unlimited balancer
 [[Throughput-unlimited balancer]]
