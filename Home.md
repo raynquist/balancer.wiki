@@ -1,21 +1,18 @@
-Welcome to the balancer wiki!
-
 ## Just give me the blueprints
 
 ## What is a balancer
 
 ## n-n balancer
-[[n-n balancer]]
-* divide by 2
-    * or other numbers
-* loopback
-    * multiple loopbacks
+(Main page: [[n-n balancer]])
+
+The simplest and most common way to construct an n-n balancer is to use these 3 construction methods recursively:
 
 ![n-n balancer](https://github.com/raynquist/balancer/blob/master/images/n-n%20balancer.png)
 
 ## n-m balancer
 [[n-m balancer]]
 * n-n + m-m
+    * remove unused sections
     * remove redundant balancing
 * incorrect construction methods
     * loopback n-m
