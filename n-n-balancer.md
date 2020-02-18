@@ -6,6 +6,8 @@ The simplest way to construct an n-n balancer is to use these 3 construction met
 
 ![n-n balancer](https://github.com/raynquist/balancer/blob/master/images/n-n%20balancer.png)
 
+* 11-11 example
+
 ## sub-balancer
 * why it works
 * divide by other numbers
