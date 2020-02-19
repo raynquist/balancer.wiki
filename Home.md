@@ -17,7 +17,8 @@ To construct an n-m balancer, connect an n-n balancer to an m-m balancer.  Optio
 ![n-m balancer](https://github.com/raynquist/balancer/blob/master/images/n-m%20balancer.png)
 
 ## Throughput-unlimited balancer
-[[Throughput-unlimited balancer]]
+(Main page: [[Throughput-unlimited balancer]])
+
 * 2x n-n in series
     * 4-4
     * proof
@@ -29,6 +30,9 @@ To construct an n-m balancer, connect an n-n balancer to an m-m balancer.  Optio
     * actual calculation of min throughput of 2^n balancers?
 * does not maintain balance
 * item timing
+
+![TU n-n balancer](https://github.com/raynquist/balancer/blob/master/images/TU%20n-n%20balancer.png)
+![TU n-m balancer](https://github.com/raynquist/balancer/blob/master/images/TU%20n-m%20balancer.png)
 
 ## Universal Balancer
 [[Universal balancer]]
