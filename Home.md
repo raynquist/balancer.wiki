@@ -5,7 +5,7 @@
 ## n-n balancer
 (Main page: [[n-n balancer]])
 
-The simplest and most common way to construct an n-n balancer is to use these 3 construction methods recursively:
+The simplest and most common way to construct an n-n balancer is to use these three construction methods recursively:
 
 ![n-n balancer](https://github.com/raynquist/balancer/blob/master/images/n-n%20balancer.png)
 
@@ -26,10 +26,6 @@ When connecting balancers you can optionally remove a layer of redundant splitte
 ![TU n-n balancer](https://github.com/raynquist/balancer/blob/master/images/TU%20n-n%20balancer.png)
 ![TU n-m balancer](https://github.com/raynquist/balancer/blob/master/images/TU%20n-m%20balancer.png)
 
-## Universal Balancer
-[[Universal balancer]]
-* wrong construction method
-
 ## Lane balancer
 [[Lane balancer]]
 * not that different from belt balancers
@@ -38,6 +34,10 @@ When connecting balancers you can optionally remove a layer of redundant splitte
     * is in fact throughput unlimited
     * output lane balancer
     * input lane balancer
+
+## Universal Balancer
+[[Universal balancer]]
+* wrong construction method
 
 ## Optimization techniques
 [[Optimization techniques]]
