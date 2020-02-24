@@ -15,4 +15,16 @@
     * underground
 * braiding
 
-# Misc
+# Common layout patterns
+* layer of splitters at beginning and end
+* shortest splitter to splitter connection
+    * double layer
+    * "triple" layer
+* loopback
+    * common loopback patterns
+        * shortest loopback
+    * loop forward
+* underground through splitter layer
+* lane switch
+    * double lane switch
+    * quadruple lane switch
