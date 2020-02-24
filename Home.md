@@ -21,14 +21,10 @@ When connecting balancers you can optionally remove a layer of redundant splitte
 ![TU n-m balancer](https://github.com/raynquist/balancer/blob/master/images/TU%20n-m%20balancer.png)
 
 ## [[Lane balancer]]
-* not that different from belt balancers
-* sideload onto underground
-* sideload onto belt
-    * is in fact throughput unlimited
-    * output lane balancer
-    * input lane balancer
+A lane balancer balances all belts as well as both lanes of each belt.  Lane balancers use sideloading to manipulate lanes, but otherwise follow the same principles as belt balancing.  The graph of a lane balancer with n lanes is the same as the graph of a belt balancer with n belts.
 
-## [[Universal Balancer]]
+## [[Universal balancer]]
+* minimum loopback throughput
 * wrong construction method
 
 
