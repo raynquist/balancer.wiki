@@ -9,6 +9,9 @@ To construct an n-m balancer, connect an n-n balancer to an m-m balancer.  The n
     * 2-3?
     * 5-7?
 
+* loopback merge
+    * 1-5
+
 ## Incorrect construction methods
 * omit input/output
 * loopback n-m
