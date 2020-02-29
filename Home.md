@@ -1,6 +1,10 @@
 ## Just give me the blueprints
 
+[pictures](https://imgur.com/a/Y6sesVL)
+
 ## What is a balancer
+
+A balancer is like a splitter that handles more than two belts.  A balancer can be used to balance inputs, so that all the input belts are consumed evenly, or to balanced outputs, so that all output belts have the same amount of items.
 
 ## [[n-n balancer]]
 The simplest and most common way to construct an n-n balancer is to use these three construction methods recursively:
@@ -55,6 +59,7 @@ A universal balancer is a balancer that maintains balance even when neither all 
 * [[Optimization techniques]]
 * balancers are reversible
 * must use all input or all output
+    * either balancing input or balancing output, not both
 * command-line analyzer
     * does not support lane or priority
     * false positives
