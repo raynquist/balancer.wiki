@@ -8,7 +8,7 @@ The simplest and most common way to construct an n-n balancer is to use these th
 ![n-n balancer](https://github.com/raynquist/balancer/blob/master/images/n-n%20balancer.png)
 
 ## [[n-m balancer]]
-To construct an n-m balancer, connect an n-n balancer to an m-m balancer.  Optionally remove any unused parts and any redundant balancing in the larger balancer.
+To construct an n-m balancer, connect an n-n balancer to an m-m balancer.  Optionally remove any unused parts and any redundant balancing in the larger sub-balancer.
 
 ![n-m balancer](https://github.com/raynquist/balancer/blob/master/images/n-m%20balancer.png)
 
@@ -24,9 +24,9 @@ When connecting balancers you can optionally remove a layer of redundant splitte
 A lane balancer balances all belts as well as both lanes of each belt.  Lane balancers use sideloading to manipulate lanes, but otherwise follow the same principles as belt balancing.  The graph of a lane balancer with n lanes is the same as the graph of a belt balancer with n belts.
 
 ## [[Universal balancer]]
-* minimum loopback throughput
-* wrong construction method
+A universal balancer is a balancer that maintains balance even when neither all inputs nor all outputs are being utilized.  It accomplishes this by using priority splitters to dynamically loopback unused outputs to unused inputs.
 
+(picture of universal balancer)
 
 ## Actual math?
 [[Graph Theory]]
