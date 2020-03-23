@@ -1,5 +1,17 @@
-# Alternative graphs
+# Balancer graph variations
+
+When creating balancers, it's good to be able to choose from different variations of balancer graphs.  The more variations one considers, the more likely it is for one of the variations to result in a more compact layout.  Some of the main graph variations are covered in their respective balancer pages.  This section discusses the more advanced methods of creating graph variations.
+
 ## Emergent sub-balancer substitution
+
+Constructing a balancer involves using sub-balancers.  These are sub-balancers that are explicitly called for by the construction method.  However oftentimes one can find a section in the balancer graph that forms a valid balancer, but is not a sub-balancer called for by the construction method.
+
+For example, consider a 6-6 that is made with two 3-3s:
+
+(picture of 6-6 made with two 3-3s)
+
+
+
 ## Loopback substitution
 * over-balance
 ## Pigeonhole
@@ -10,7 +22,7 @@
 
 # Layout tricks
 * avoiding splitter connection
-    * more splitter
+    * more splitters
     * splitter filter
     * underground
 * braiding
