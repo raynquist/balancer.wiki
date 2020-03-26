@@ -4,13 +4,15 @@ When creating balancers, it's good to be able to choose from different variation
 
 ## Emergent sub-balancer substitution
 
-Constructing a balancer involves using sub-balancers.  These are sub-balancers that are explicitly called for by the construction method.  However oftentimes one can find a section in the balancer graph that forms a valid balancer, but is not a sub-balancer called for by the construction method.
+Constructing a balancer involves using sub-balancers.  These are sub-balancers that are explicitly called for by the construction method.  However oftentimes one can find a sub-section in the balancer graph that forms a valid balancer, but is not a sub-balancer called for by the construction method.  Once you've identified such a sub-balancer, you have the option of substituting it with an equivalent sub-balancer.
 
-For example, consider a 6-6 that is made with two 3-3s:
+For example, consider a 6-6 that is made with two 3-3s. The top layer of splitters can be connected two different ways.
 
-(picture of 6-6 made with two 3-3s)
+(picture of multiple 6-6 made with two 3-3s)
 
+If you look closely at the second graph, you will find that there exists a sub-graph that is equivalent to a 4-4.  This 4-4 is not one of the sub-balancers used by the construction method, but it nevertheless functions as a 4-4.  With this 4-4 identified we can substitute it with a different 4-4, modifying the overall balancer graph.  Because the new 4-4 is equivalent in function as the old 4-4, the overall 6-6 remains a valid balancer.
 
+(picture of the 6-6 with the emergent 4-4)
 
 ## Loopback substitution
 * over-balance
