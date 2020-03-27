@@ -3,4 +3,5 @@ A universal balancer is a balancer that maintains balance even when neither all 
 (picture of universal balancer)
 
 * minimum loopback throughput
+    * discrete universal balancer
 * wrong construction method
