@@ -8,11 +8,11 @@ Constructing a balancer involves using sub-balancers.  These are sub-balancers t
 
 For example, consider a 6-6 that is made with two 3-3s. The top layer of splitters can be connected two different ways.
 
-(picture of multiple 6-6 made with two 3-3s)
+![emergent sub-balancer 1](https://github.com/raynquist/balancer/blob/master/images/emergent%20sub-balancer%201.png)
 
 If you look closely at the second graph, you will find that there exists a sub-graph that is equivalent to a 4-4.  This 4-4 is not one of the sub-balancers used by the construction method, but it nevertheless functions as a 4-4.  With this 4-4 identified we can substitute it with a different 4-4, modifying the overall balancer graph.  Because the new 4-4 is equivalent in function as the old 4-4, the overall 6-6 remains a valid balancer.
 
-(picture of the 6-6 with the emergent 4-4)
+![emergent sub-balancer 2](https://github.com/raynquist/balancer/blob/master/images/emergent%20sub-balancer%202.png)
 
 ## Loopback substitution
 * over-balance
