@@ -42,6 +42,7 @@ A universal balancer is a balancer that maintains balance even when neither all 
 ## Other constructs
 [[Throughput-unlimiters]]
 * sorting network
+    * triangle?
     * odd-even
     * other
 * benes
