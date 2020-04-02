@@ -15,7 +15,25 @@ If you look closely at the second graph, you will find that there exists a sub-g
 ![emergent sub-balancer 2](https://github.com/raynquist/balancer/blob/master/images/emergent%20sub-balancer%202.png)
 
 ## Loopback substitution
-* over-balance
+
+If a balancer uses multiple sub-balancers that have loopbacks, instead of looping the sub-balancer back into itself, you can also loopback into one of the other sub-balancers.
+
+For example, consider a 6-6 that is made with two 3-3s.  The 3-3s each contain a loopback.  The 6-6 as a whole has "8" balanced inputs when we include the loopbacks.
+
+(picture showing what I just said)
+
+Because the 8 inputs are balanced, the loopbacks can connect to any of the 8.
+
+(picture showing the two variations)
+
+Another example, consider a 12-12 that is made with two 6-6s.  The 3-3s within the 6-6s have loopbacks.  The 12-12 as a whole has "16" balanced outputs when we include the loopbacks.
+
+(picture of 12-12)
+
+Same concept here, the loopbacks can come from any of the 16 outputs.  In fact you can arrange it so that all outputs of a sub-balancer are used as loopback.
+
+(picture of the substitution)
+
 ## Pigeonhole
 ## Mixing belt tiers
 * yellow loop
