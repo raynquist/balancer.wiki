@@ -28,11 +28,11 @@ Because the 8 inputs are balanced, the loopbacks can connect to any of the 8.
 
 Another example, consider a 12-12 that is made with two 6-6s.  The 3-3s within the 6-6s have loopbacks.  The 12-12 as a whole has 16 balanced "outputs" when we include the loopbacks.
 
-(picture of 12-12)
+![loopback substitution 3](https://github.com/raynquist/balancer/blob/master/images/loopback_sub_3.png)
 
 Same concept here, the loopbacks can come from any of the 16 outputs.  In fact you can arrange it so that all outputs of one sub-balancer are used as loopback.
 
-(picture of the substitution)
+![loopback substitution 4](https://github.com/raynquist/balancer/blob/master/images/loopback_sub_4.png)
 
 ## Pigeonhole
 ## Mixing belt tiers
