@@ -48,6 +48,7 @@ A universal balancer is a balancer that maintains balance even when neither all 
 * benes
 
 [[Ratio splitter]]
+
 [[belt speed limiter]]
 * ratio splitter
 * using lower tier belts
