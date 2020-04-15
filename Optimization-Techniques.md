@@ -39,7 +39,6 @@ Same concept here, the loopbacks can come from any of the 16 outputs.  In fact y
 ## Mixing belt tiers
 * yellow loop
 * incorrect usage
-## Throughtput-unlimited using priority
 
 # Layout tricks
 * avoiding splitter connection
