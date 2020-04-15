@@ -12,6 +12,8 @@ When connecting balancers you can optionally remove a layer of redundant splitte
 * n-m
     * n-m and m-m in series
     * upsize then balance
+    * 1-n
+        * priority
 * throughput of regular balancers
     * actual calculation of min throughput of 2^n balancers?
 * does not maintain balance
