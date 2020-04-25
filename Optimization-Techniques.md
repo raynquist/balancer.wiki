@@ -34,7 +34,12 @@ Same concept here, the loopbacks can come from any of the 16 outputs.  In fact y
 
 ![loopback substitution 4](https://github.com/raynquist/balancer/blob/master/images/loopback_sub_4.png)
 
-## Pigeonhole
+## Sub-graph substitution
+
+* 1-9
+* 3-3 non-example
+
+## Complete the square
 
 ## Mixing belt tiers
 * yellow loop
