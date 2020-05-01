@@ -33,11 +33,11 @@ A universal balancer is a balancer that maintains balance even when neither all 
 (picture of universal balancer)
 
 ## Actual math?
-[[Graph Theory]]
+[[Multistage interconnection networks]]
 * benes
 * butterfly
 
-[[Geometric Sum]]
+[[Sum of geometric series]]
 
 ## Other constructs
 [[Throughput-unlimiters]]
