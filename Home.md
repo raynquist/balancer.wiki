@@ -35,7 +35,18 @@ A universal balancer is a balancer that maintains balance even when neither all 
 ## Actual math?
 [[Multistage interconnection networks]]
 * benes
-* butterfly
+    * rearrangeable non-blocking
+* omega/butterfly
+    * bitonic sorting network?
+* dissimilarities
+    * switches
+        * arbitrary benes
+            * optimized arbitrary benes
+        * crossbar network
+        * routing
+    * no loopback
+    * double omega
+
 
 [[Sum of geometric series]]
 
