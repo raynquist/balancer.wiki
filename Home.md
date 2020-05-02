@@ -37,7 +37,8 @@ A universal balancer is a balancer that maintains balance even when neither all 
 * benes
     * rearrangeable non-blocking
 * omega/butterfly
-    * bitonic sorting network?
+    * bitonic merger?
+    * FFT?
 * dissimilarities
     * switches
         * arbitrary benes
