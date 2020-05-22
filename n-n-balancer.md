@@ -6,7 +6,13 @@ The simplest and most common way to construct an n-n balancer is to use these th
 
 ![n-n balancer](https://github.com/raynquist/balancer/blob/master/images/n-n%20balancer.png)
 
-* 11-11 example
+For example, suppose we want to create an 11-11 balancer, it can be deconstructed like this:
+
+![11-11_decon](https://github.com/raynquist/balancer/blob/master/images/11-11_decon.png)
+
+Put it all together and this is what the resulting 11-11 balancer looks like:
+
+![11-11](https://github.com/raynquist/balancer/blob/master/images/11-11.png)
 
 ## sub-balancer
 * why it works
