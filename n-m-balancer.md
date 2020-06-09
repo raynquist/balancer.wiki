@@ -14,10 +14,6 @@ To construct an n-m balancer, connect an n-n balancer to an m-m balancer.  The n
 
 ## Upscale then balance
 
-## Benes
-
-## Priority
-
 ## Incorrect construction methods
 * omit input/output
 * loopback n-m
