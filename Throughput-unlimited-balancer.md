@@ -12,7 +12,7 @@ When connecting balancers you can optionally remove a layer of redundant splitte
 * n-m
     * n-m and m-m in series
     * upsize then balance
-    * Benes
+    * Benes? (TU sub-balancer substitution)
     * 1-n
         * priority
 * throughput of regular balancers
