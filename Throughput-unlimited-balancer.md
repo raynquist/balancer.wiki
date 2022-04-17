@@ -9,6 +9,8 @@ When connecting balancers you can optionally remove a layer of redundant splitte
     * 4-4
     * proof
     * loopback choice
+* n-n + ?
+    * 3-3
 * n-m
     * n-m and m-m in series
     * upsize then balance
