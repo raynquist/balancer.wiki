@@ -65,4 +65,5 @@ A universal balancer is a balancer that maintains balance even when neither all 
 * command-line analyzer
     * does not support lane or priority
     * false positives
-* balancer generator?
+* balancer generator
+* abcd analysis
