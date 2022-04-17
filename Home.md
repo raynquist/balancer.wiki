@@ -55,6 +55,8 @@ A universal balancer is a balancer that maintains balance even when neither all 
 * n-1 balancer
 * belt speed limiter
 
+[[Priority balancer]]
+
 ## Uncategorized
 * [[Optimization techniques]]
 * balancers are reversible
