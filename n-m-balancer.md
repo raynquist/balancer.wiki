@@ -17,3 +17,8 @@ To construct an n-m balancer, connect an n-n balancer to an m-m balancer.  The n
 ## Incorrect construction methods
 * omit input/output
 * loopback n-m
+
+## Enhanced throughput
+* throughput limitation compared to n-n
+* 8-8 example
+* what even is the construction method?
