@@ -9,14 +9,19 @@ When connecting balancers you can optionally remove a layer of redundant splitte
     * 4-4
     * proof
     * loopback choice
-* n-n + ?
-    * 3-3
 * n-m
+    * 1-n
     * n-m and m-m in series
     * upsize then balance
-    * Benes? (TU sub-balancer substitution)
-    * 1-n
-        * priority
+* priority
+    * single belt
+    * multi belt
+* balancer + throughput unlimiter
+    * general
+    * ???
+        * 3-3
+        * 2-4
+* sub-balancer substitution (Benes)
 * throughput of regular balancers
     * actual calculation of min throughput of 2^n balancers?
 * does not maintain balance
